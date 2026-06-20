@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+node_modules/
+.opencode/
+.kilocode/
+opencode.json
+package.json
+package-lock.json
+*.egg-info/
+.venv/
